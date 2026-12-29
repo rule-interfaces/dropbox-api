@@ -1,11 +1,11 @@
-public import JSON
+import JSON
 
 extension Dropbox.Failure {
-    @frozen public struct Explanation: Hashable, Sendable {
-        public var code: String?
-        public var reason: String?
+    struct Explanation: Hashable, Sendable {
+        var code: String?
+        var reason: String?
 
-        public init(code: String? = nil, reason: String? = nil) {
+        init(code: String? = nil, reason: String? = nil) {
             self.code = code
             self.reason = reason
         }
@@ -13,14 +13,14 @@ extension Dropbox.Failure {
 }
 
 extension Dropbox.Failure.Explanation {
-    public init(_ json: JSON) {
+    init(_ json: JSON) {
         self.init(
             code: Self.code(of: json["error"]),
             reason: Self.text(json["user_message"]["text"]) ?? Self.text(json["error_summary"])
         )
     }
 
-    public var json: JSON {
+    var json: JSON {
         var members: [(String, JSON)] = []
         members.reserveCapacity(2)
         if let reason { members.append(("error_summary", .string(reason))) }
