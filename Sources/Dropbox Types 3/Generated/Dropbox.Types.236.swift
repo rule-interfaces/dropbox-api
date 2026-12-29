@@ -1,0 +1,30 @@
+import Coder_Macros
+public import Dropbox_Types_1
+public import JSON
+public import JSON_Macros
+
+extension Dropbox {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct TeamLogEventTypeArgShowcaseRemoveMember: Hashable, Sendable, JSON.Coded {
+        @Named(".tag")
+        public let tag: Dropbox.TeamLogEventTypeArgShowcaseRemoveMember.Tag
+
+        public init() {
+            self.tag = .showcaseRemoveMember
+        }
+
+        private init(tag: Dropbox.TeamLogEventTypeArgShowcaseRemoveMember.Tag) {
+            self.tag = tag
+        }
+    }
+}
+
+extension Dropbox.TeamLogEventTypeArgShowcaseRemoveMember.Tag {
+    public var description: String { rawValue }
+}
+
+extension Dropbox.TeamLogEventTypeArgShowcaseRemoveMember {
+    public enum Tag: String, Hashable, Sendable, JSON.Coded, CustomStringConvertible {
+        case showcaseRemoveMember = "showcase_remove_member"
+    }
+}

@@ -1,0 +1,30 @@
+import Coder_Macros
+public import Dropbox_Types_1
+public import JSON
+public import JSON_Macros
+
+extension Dropbox {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct TeamLogEventTypeArgTwoAccountChangePolicy: Hashable, Sendable, JSON.Coded {
+        @Named(".tag")
+        public let tag: Dropbox.TeamLogEventTypeArgTwoAccountChangePolicy.Tag
+
+        public init() {
+            self.tag = .twoAccountChangePolicy
+        }
+
+        private init(tag: Dropbox.TeamLogEventTypeArgTwoAccountChangePolicy.Tag) {
+            self.tag = tag
+        }
+    }
+}
+
+extension Dropbox.TeamLogEventTypeArgTwoAccountChangePolicy.Tag {
+    public var description: String { rawValue }
+}
+
+extension Dropbox.TeamLogEventTypeArgTwoAccountChangePolicy {
+    public enum Tag: String, Hashable, Sendable, JSON.Coded, CustomStringConvertible {
+        case twoAccountChangePolicy = "two_account_change_policy"
+    }
+}

@@ -1,0 +1,1104 @@
+{
+  "namespace": "Dropbox",
+  "root": "/2",
+  "operations": {
+    "POST /2/account/delete_profile_photo": "deleteProfilePhoto",
+    "POST /2/account/get_photo": "getPhoto",
+    "POST /2/account/set_profile_photo": "setProfilePhoto",
+    "POST /2/auth/token/from_oauth1": "fromOauth1",
+    "POST /2/auth/token/revoke": "revoke",
+    "POST /2/check/app": "app",
+    "POST /2/check/user": "user",
+    "POST /2/contacts/delete_manual_contacts": "deleteManualContacts",
+    "POST /2/contacts/delete_manual_contacts_batch": "deleteManualContactsBatch",
+    "POST /2/file_properties/properties/add": "add",
+    "POST /2/file_properties/properties/overwrite": "overwrite",
+    "POST /2/file_properties/properties/remove": "remove",
+    "POST /2/file_properties/properties/search": "search",
+    "POST /2/file_properties/properties/search/continue": "searchContinue",
+    "POST /2/file_properties/properties/update": "update",
+    "POST /2/file_properties/templates/add_for_team": "addForTeam",
+    "POST /2/file_properties/templates/add_for_user": "addForUser",
+    "POST /2/file_properties/templates/get_for_team": "getForTeam",
+    "POST /2/file_properties/templates/get_for_user": "getForUser",
+    "POST /2/file_properties/templates/list_for_team": "listForTeam",
+    "POST /2/file_properties/templates/list_for_user": "listForUser",
+    "POST /2/file_properties/templates/remove_for_team": "removeForTeam",
+    "POST /2/file_properties/templates/remove_for_user": "removeForUser",
+    "POST /2/file_properties/templates/update_for_team": "updateForTeam",
+    "POST /2/file_properties/templates/update_for_user": "updateForUser",
+    "POST /2/file_requests/count": "count",
+    "POST /2/file_requests/create": "create",
+    "POST /2/file_requests/delete": "delete",
+    "POST /2/file_requests/delete_all_closed": "deleteAllClosed",
+    "POST /2/file_requests/get": "get",
+    "POST /2/file_requests/list": "list",
+    "POST /2/file_requests/list/continue": "listContinue",
+    "POST /2/file_requests/list_v2": "listV2",
+    "POST /2/file_requests/update": "update",
+    "POST /2/files/alpha/get_metadata": "getMetadata",
+    "POST /2/files/alpha/upload": "upload",
+    "POST /2/files/copy": "copy",
+    "POST /2/files/copy_batch": "copyBatch",
+    "POST /2/files/copy_batch/check": "copyBatchCheck",
+    "POST /2/files/copy_batch/check_v2": "copyBatchCheckV2",
+    "POST /2/files/copy_batch_v2": "copyBatchV2",
+    "POST /2/files/copy_reference/get": "get",
+    "POST /2/files/copy_reference/save": "save",
+    "POST /2/files/copy_v2": "copyV2",
+    "POST /2/files/create_folder": "createFolder",
+    "POST /2/files/create_folder_batch": "createFolderBatch",
+    "POST /2/files/create_folder_batch/check": "createFolderBatchCheck",
+    "POST /2/files/create_folder_v2": "createFolderV2",
+    "POST /2/files/delete": "delete",
+    "POST /2/files/delete_batch": "deleteBatch",
+    "POST /2/files/delete_batch/check": "deleteBatchCheck",
+    "POST /2/files/delete_v2": "deleteV2",
+    "POST /2/files/download": "download",
+    "POST /2/files/download_zip": "downloadZip",
+    "POST /2/files/export": "export",
+    "POST /2/files/get_file_lock_batch": "getFileLockBatch",
+    "POST /2/files/get_metadata": "getMetadata",
+    "POST /2/files/get_preview": "getPreview",
+    "POST /2/files/get_temporary_link": "getTemporaryLink",
+    "POST /2/files/get_temporary_upload_link": "getTemporaryUploadLink",
+    "POST /2/files/get_thumbnail": "getThumbnail",
+    "POST /2/files/get_thumbnail_batch": "getThumbnailBatch",
+    "POST /2/files/get_thumbnail_v2": "getThumbnailV2",
+    "POST /2/files/list_folder": "listFolder",
+    "POST /2/files/list_folder/continue": "listFolderContinue",
+    "POST /2/files/list_folder/get_latest_cursor": "listFolderGetLatestCursor",
+    "POST /2/files/list_folder/longpoll": "listFolderLongpoll",
+    "POST /2/files/list_revisions": "listRevisions",
+    "POST /2/files/lock_file_batch": "lockFileBatch",
+    "POST /2/files/move": "move",
+    "POST /2/files/move_batch": "moveBatch",
+    "POST /2/files/move_batch/check": "moveBatchCheck",
+    "POST /2/files/move_batch/check_v2": "moveBatchCheckV2",
+    "POST /2/files/move_batch_v2": "moveBatchV2",
+    "POST /2/files/move_v2": "moveV2",
+    "POST /2/files/paper/create": "create",
+    "POST /2/files/paper/update": "update",
+    "POST /2/files/permanently_delete": "permanentlyDelete",
+    "POST /2/files/properties/add": "add",
+    "POST /2/files/properties/overwrite": "overwrite",
+    "POST /2/files/properties/update": "update",
+    "POST /2/files/restore": "restore",
+    "POST /2/files/save_url": "saveUrl",
+    "POST /2/files/save_url/check_job_status": "saveUrlCheckJobStatus",
+    "POST /2/files/search": "search",
+    "POST /2/files/search/continue_v2": "searchContinueV2",
+    "POST /2/files/search_v2": "searchV2",
+    "POST /2/files/tags/add": "add",
+    "POST /2/files/tags/get": "get",
+    "POST /2/files/tags/remove": "remove",
+    "POST /2/files/unlock_file_batch": "unlockFileBatch",
+    "POST /2/files/upload": "upload",
+    "POST /2/files/upload_session/append": "append",
+    "POST /2/files/upload_session/append_batch": "appendBatch",
+    "POST /2/files/upload_session/append_v2": "appendV2",
+    "POST /2/files/upload_session/finish": "finish",
+    "POST /2/files/upload_session/finish_batch": "finishBatch",
+    "POST /2/files/upload_session/finish_batch/check": "finishBatchCheck",
+    "POST /2/files/upload_session/finish_batch_v2": "finishBatchV2",
+    "POST /2/files/upload_session/start": "start",
+    "POST /2/files/upload_session/start_batch": "startBatch",
+    "POST /2/openid/userinfo": "userinfo",
+    "POST /2/paper/docs/archive": "archive",
+    "POST /2/paper/docs/create": "create",
+    "POST /2/paper/docs/download": "download",
+    "POST /2/paper/docs/folder_users/list": "list",
+    "POST /2/paper/docs/folder_users/list/continue": "listContinue",
+    "POST /2/paper/docs/get_folder_info": "getFolderInfo",
+    "POST /2/paper/docs/get_metadata": "getMetadata",
+    "POST /2/paper/docs/list": "list",
+    "POST /2/paper/docs/list/continue": "listContinue",
+    "POST /2/paper/docs/permanently_delete": "permanentlyDelete",
+    "POST /2/paper/docs/sharing_policy/get": "get",
+    "POST /2/paper/docs/sharing_policy/set": "set",
+    "POST /2/paper/docs/update": "update",
+    "POST /2/paper/docs/users/add": "add",
+    "POST /2/paper/docs/users/list": "list",
+    "POST /2/paper/docs/users/list/continue": "listContinue",
+    "POST /2/paper/docs/users/remove": "remove",
+    "POST /2/paper/folders/create": "create",
+    "POST /2/sharing/add_file_member": "addFileMember",
+    "POST /2/sharing/add_folder_member": "addFolderMember",
+    "POST /2/sharing/check_job_status": "checkJobStatus",
+    "POST /2/sharing/check_remove_member_job_status": "checkRemoveMemberJobStatus",
+    "POST /2/sharing/check_share_job_status": "checkShareJobStatus",
+    "POST /2/sharing/create_shared_link": "createSharedLink",
+    "POST /2/sharing/create_shared_link_with_settings": "createSharedLinkWithSettings",
+    "POST /2/sharing/get_file_metadata": "getFileMetadata",
+    "POST /2/sharing/get_file_metadata/batch": "getFileMetadataBatch",
+    "POST /2/sharing/get_folder_metadata": "getFolderMetadata",
+    "POST /2/sharing/get_shared_link_file": "getSharedLinkFile",
+    "POST /2/sharing/get_shared_link_metadata": "getSharedLinkMetadata",
+    "POST /2/sharing/get_shared_links": "getSharedLinks",
+    "POST /2/sharing/list_file_members": "listFileMembers",
+    "POST /2/sharing/list_file_members/batch": "listFileMembersBatch",
+    "POST /2/sharing/list_file_members/continue": "listFileMembersContinue",
+    "POST /2/sharing/list_folder_members": "listFolderMembers",
+    "POST /2/sharing/list_folder_members/continue": "listFolderMembersContinue",
+    "POST /2/sharing/list_folders": "listFolders",
+    "POST /2/sharing/list_folders/continue": "listFoldersContinue",
+    "POST /2/sharing/list_mountable_folders": "listMountableFolders",
+    "POST /2/sharing/list_mountable_folders/continue": "listMountableFoldersContinue",
+    "POST /2/sharing/list_received_files": "listReceivedFiles",
+    "POST /2/sharing/list_received_files/continue": "listReceivedFilesContinue",
+    "POST /2/sharing/list_shared_links": "listSharedLinks",
+    "POST /2/sharing/modify_shared_link_settings": "modifySharedLinkSettings",
+    "POST /2/sharing/mount_folder": "mountFolder",
+    "POST /2/sharing/relinquish_access": "relinquishAccess",
+    "POST /2/sharing/relinquish_file_membership": "relinquishFileMembership",
+    "POST /2/sharing/relinquish_folder_membership": "relinquishFolderMembership",
+    "POST /2/sharing/remove_file_member_2": "removeFileMember2",
+    "POST /2/sharing/remove_folder_member": "removeFolderMember",
+    "POST /2/sharing/revoke_shared_link": "revokeSharedLink",
+    "POST /2/sharing/set_access_inheritance": "setAccessInheritance",
+    "POST /2/sharing/share_folder": "shareFolder",
+    "POST /2/sharing/transfer_folder": "transferFolder",
+    "POST /2/sharing/unmount_folder": "unmountFolder",
+    "POST /2/sharing/unshare_file": "unshareFile",
+    "POST /2/sharing/unshare_folder": "unshareFolder",
+    "POST /2/sharing/update_file_member": "updateFileMember",
+    "POST /2/sharing/update_file_policy": "updateFilePolicy",
+    "POST /2/sharing/update_folder_member": "updateFolderMember",
+    "POST /2/sharing/update_folder_policy": "updateFolderPolicy",
+    "POST /2/team/devices/list_member_devices": "listMemberDevices",
+    "POST /2/team/devices/list_members_devices": "listMembersDevices",
+    "POST /2/team/devices/list_team_devices": "listTeamDevices",
+    "POST /2/team/devices/revoke_device_session": "revokeDeviceSession",
+    "POST /2/team/devices/revoke_device_session_batch": "revokeDeviceSessionBatch",
+    "POST /2/team/features/get_values": "getValues",
+    "POST /2/team/get_info": "getInfo",
+    "POST /2/team/groups/create": "create",
+    "POST /2/team/groups/delete": "delete",
+    "POST /2/team/groups/get_info": "getInfo",
+    "POST /2/team/groups/job_status/get": "get",
+    "POST /2/team/groups/list": "list",
+    "POST /2/team/groups/list/continue": "listContinue",
+    "POST /2/team/groups/members/add": "add",
+    "POST /2/team/groups/members/list": "list",
+    "POST /2/team/groups/members/list/continue": "listContinue",
+    "POST /2/team/groups/members/remove": "remove",
+    "POST /2/team/groups/members/set_access_type": "setAccessType",
+    "POST /2/team/groups/update": "update",
+    "POST /2/team/legal_holds/create_policy": "createPolicy",
+    "POST /2/team/legal_holds/get_policy": "getPolicy",
+    "POST /2/team/legal_holds/list_held_revisions": "listHeldRevisions",
+    "POST /2/team/legal_holds/list_held_revisions_continue": "listHeldRevisionsContinue",
+    "POST /2/team/legal_holds/list_policies": "listPolicies",
+    "POST /2/team/legal_holds/release_policy": "releasePolicy",
+    "POST /2/team/legal_holds/update_policy": "updatePolicy",
+    "POST /2/team/linked_apps/list_member_linked_apps": "listMemberLinkedApps",
+    "POST /2/team/linked_apps/list_members_linked_apps": "listMembersLinkedApps",
+    "POST /2/team/linked_apps/list_team_linked_apps": "listTeamLinkedApps",
+    "POST /2/team/linked_apps/revoke_linked_app": "revokeLinkedApp",
+    "POST /2/team/linked_apps/revoke_linked_app_batch": "revokeLinkedAppBatch",
+    "POST /2/team/member_space_limits/excluded_users/add": "add",
+    "POST /2/team/member_space_limits/excluded_users/list": "list",
+    "POST /2/team/member_space_limits/excluded_users/list/continue": "listContinue",
+    "POST /2/team/member_space_limits/excluded_users/remove": "remove",
+    "POST /2/team/member_space_limits/get_custom_quota": "getCustomQuota",
+    "POST /2/team/member_space_limits/remove_custom_quota": "removeCustomQuota",
+    "POST /2/team/member_space_limits/set_custom_quota": "setCustomQuota",
+    "POST /2/team/members/add": "add",
+    "POST /2/team/members/add/job_status/get": "addJobStatusGet",
+    "POST /2/team/members/add/job_status/get_v2": "addJobStatusGetV2",
+    "POST /2/team/members/add_v2": "addV2",
+    "POST /2/team/members/delete_former_member_files": "deleteFormerMemberFiles",
+    "POST /2/team/members/delete_profile_photo": "deleteProfilePhoto",
+    "POST /2/team/members/delete_profile_photo_v2": "deleteProfilePhotoV2",
+    "POST /2/team/members/get_available_team_member_roles": "getAvailableTeamMemberRoles",
+    "POST /2/team/members/get_info": "getInfo",
+    "POST /2/team/members/get_info_v2": "getInfoV2",
+    "POST /2/team/members/list": "list",
+    "POST /2/team/members/list/continue": "listContinue",
+    "POST /2/team/members/list/continue_v2": "listContinueV2",
+    "POST /2/team/members/list_v2": "listV2",
+    "POST /2/team/members/move_former_member_files": "moveFormerMemberFiles",
+    "POST /2/team/members/move_former_member_files/job_status/check": "moveFormerMemberFilesJobStatusCheck",
+    "POST /2/team/members/recover": "recover",
+    "POST /2/team/members/remove": "remove",
+    "POST /2/team/members/remove/job_status/get": "removeJobStatusGet",
+    "POST /2/team/members/secondary_emails/add": "add",
+    "POST /2/team/members/secondary_emails/delete": "delete",
+    "POST /2/team/members/secondary_emails/resend_verification_emails": "resendVerificationEmails",
+    "POST /2/team/members/send_welcome_email": "sendWelcomeEmail",
+    "POST /2/team/members/set_admin_permissions": "setAdminPermissions",
+    "POST /2/team/members/set_admin_permissions_v2": "setAdminPermissionsV2",
+    "POST /2/team/members/set_profile": "setProfile",
+    "POST /2/team/members/set_profile_photo": "setProfilePhoto",
+    "POST /2/team/members/set_profile_photo_v2": "setProfilePhotoV2",
+    "POST /2/team/members/set_profile_v2": "setProfileV2",
+    "POST /2/team/members/suspend": "suspend",
+    "POST /2/team/members/suspend_batch": "suspendBatch",
+    "POST /2/team/members/suspend_batch/job_status/check": "suspendBatchJobStatusCheck",
+    "POST /2/team/members/unsuspend": "unsuspend",
+    "POST /2/team/namespaces/list": "list",
+    "POST /2/team/namespaces/list/continue": "listContinue",
+    "POST /2/team/properties/template/add": "add",
+    "POST /2/team/properties/template/get": "get",
+    "POST /2/team/reports/get_activity": "getActivity",
+    "POST /2/team/reports/get_devices": "getDevices",
+    "POST /2/team/reports/get_membership": "getMembership",
+    "POST /2/team/reports/get_storage": "getStorage",
+    "POST /2/team/sharing_allowlist/add": "add",
+    "POST /2/team/sharing_allowlist/list": "list",
+    "POST /2/team/sharing_allowlist/list/continue": "listContinue",
+    "POST /2/team/sharing_allowlist/remove": "remove",
+    "POST /2/team/team_folder/activate": "activate",
+    "POST /2/team/team_folder/archive": "archive",
+    "POST /2/team/team_folder/archive/check": "archiveCheck",
+    "POST /2/team/team_folder/create": "create",
+    "POST /2/team/team_folder/get_info": "getInfo",
+    "POST /2/team/team_folder/list": "list",
+    "POST /2/team/team_folder/list/continue": "listContinue",
+    "POST /2/team/team_folder/permanently_delete": "permanentlyDelete",
+    "POST /2/team/team_folder/rename": "rename",
+    "POST /2/team/team_folder/restore": "restore",
+    "POST /2/team/team_folder/space_limit/get": "get",
+    "POST /2/team/team_folder/space_limit/set": "set",
+    "POST /2/team/team_folder/update_sync_settings": "updateSyncSettings",
+    "POST /2/team/token/get_authenticated_admin": "getAuthenticatedAdmin",
+    "POST /2/team_log/get_events": "getEvents",
+    "POST /2/team_log/get_events/continue": "getEventsContinue",
+    "POST /2/users/features/get_values": "getValues",
+    "POST /2/users/get_account": "getAccount",
+    "POST /2/users/get_account_batch": "getAccountBatch",
+    "POST /2/users/get_current_account": "getCurrentAccount",
+    "POST /2/users/get_space_usage": "getSpaceUsage"
+  },
+  "corrections": {
+    "paths": {
+      "/2/account/delete_profile_photo": {
+        "x-place": "/2/account"
+      },
+      "/2/account/get_photo": {
+        "x-place": "/2/account"
+      },
+      "/2/account/set_profile_photo": {
+        "x-place": "/2/account"
+      },
+      "/2/auth/token/from_oauth1": {
+        "x-place": "/2/auth/token"
+      },
+      "/2/auth/token/revoke": {
+        "x-place": "/2/auth/token"
+      },
+      "/2/check/app": {
+        "x-place": "/2/check"
+      },
+      "/2/check/user": {
+        "x-place": "/2/check"
+      },
+      "/2/contacts/delete_manual_contacts": {
+        "x-place": "/2/contacts"
+      },
+      "/2/contacts/delete_manual_contacts_batch": {
+        "x-place": "/2/contacts"
+      },
+      "/2/file_properties/properties/add": {
+        "x-place": "/2/file_properties/properties"
+      },
+      "/2/file_properties/properties/overwrite": {
+        "x-place": "/2/file_properties/properties"
+      },
+      "/2/file_properties/properties/remove": {
+        "x-place": "/2/file_properties/properties"
+      },
+      "/2/file_properties/properties/search": {
+        "x-place": "/2/file_properties/properties"
+      },
+      "/2/file_properties/properties/search/continue": {
+        "x-place": "/2/file_properties/properties"
+      },
+      "/2/file_properties/properties/update": {
+        "x-place": "/2/file_properties/properties"
+      },
+      "/2/file_properties/templates/add_for_team": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_properties/templates/add_for_user": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_properties/templates/get_for_team": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_properties/templates/get_for_user": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_properties/templates/list_for_team": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_properties/templates/list_for_user": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_properties/templates/remove_for_team": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_properties/templates/remove_for_user": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_properties/templates/update_for_team": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_properties/templates/update_for_user": {
+        "x-place": "/2/file_properties/templates"
+      },
+      "/2/file_requests/count": {
+        "x-place": "/2/file_requests"
+      },
+      "/2/file_requests/create": {
+        "x-place": "/2/file_requests"
+      },
+      "/2/file_requests/delete": {
+        "x-place": "/2/file_requests"
+      },
+      "/2/file_requests/delete_all_closed": {
+        "x-place": "/2/file_requests"
+      },
+      "/2/file_requests/get": {
+        "x-place": "/2/file_requests"
+      },
+      "/2/file_requests/list": {
+        "x-place": "/2/file_requests"
+      },
+      "/2/file_requests/list/continue": {
+        "x-place": "/2/file_requests"
+      },
+      "/2/file_requests/list_v2": {
+        "x-place": "/2/file_requests"
+      },
+      "/2/file_requests/update": {
+        "x-place": "/2/file_requests"
+      },
+      "/2/files/alpha/get_metadata": {
+        "x-place": "/2/files/alpha"
+      },
+      "/2/files/alpha/upload": {
+        "x-place": "/2/files/alpha"
+      },
+      "/2/files/copy": {
+        "x-place": "/2/files"
+      },
+      "/2/files/copy_batch": {
+        "x-place": "/2/files"
+      },
+      "/2/files/copy_batch/check": {
+        "x-place": "/2/files"
+      },
+      "/2/files/copy_batch/check_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/copy_batch_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/copy_reference/get": {
+        "x-place": "/2/files/copy_reference"
+      },
+      "/2/files/copy_reference/save": {
+        "x-place": "/2/files/copy_reference"
+      },
+      "/2/files/copy_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/create_folder": {
+        "x-place": "/2/files"
+      },
+      "/2/files/create_folder_batch": {
+        "x-place": "/2/files"
+      },
+      "/2/files/create_folder_batch/check": {
+        "x-place": "/2/files"
+      },
+      "/2/files/create_folder_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/delete": {
+        "x-place": "/2/files"
+      },
+      "/2/files/delete_batch": {
+        "x-place": "/2/files"
+      },
+      "/2/files/delete_batch/check": {
+        "x-place": "/2/files"
+      },
+      "/2/files/delete_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/download": {
+        "x-place": "/2/files"
+      },
+      "/2/files/download_zip": {
+        "x-place": "/2/files"
+      },
+      "/2/files/export": {
+        "x-place": "/2/files"
+      },
+      "/2/files/get_file_lock_batch": {
+        "x-place": "/2/files"
+      },
+      "/2/files/get_metadata": {
+        "x-place": "/2/files"
+      },
+      "/2/files/get_preview": {
+        "x-place": "/2/files"
+      },
+      "/2/files/get_temporary_link": {
+        "x-place": "/2/files"
+      },
+      "/2/files/get_temporary_upload_link": {
+        "x-place": "/2/files"
+      },
+      "/2/files/get_thumbnail": {
+        "x-place": "/2/files"
+      },
+      "/2/files/get_thumbnail_batch": {
+        "x-place": "/2/files"
+      },
+      "/2/files/get_thumbnail_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/list_folder": {
+        "x-place": "/2/files"
+      },
+      "/2/files/list_folder/continue": {
+        "x-place": "/2/files"
+      },
+      "/2/files/list_folder/get_latest_cursor": {
+        "x-place": "/2/files"
+      },
+      "/2/files/list_folder/longpoll": {
+        "x-place": "/2/files"
+      },
+      "/2/files/list_revisions": {
+        "x-place": "/2/files"
+      },
+      "/2/files/lock_file_batch": {
+        "x-place": "/2/files"
+      },
+      "/2/files/move": {
+        "x-place": "/2/files"
+      },
+      "/2/files/move_batch": {
+        "x-place": "/2/files"
+      },
+      "/2/files/move_batch/check": {
+        "x-place": "/2/files"
+      },
+      "/2/files/move_batch/check_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/move_batch_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/move_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/paper/create": {
+        "x-place": "/2/files/paper"
+      },
+      "/2/files/paper/update": {
+        "x-place": "/2/files/paper"
+      },
+      "/2/files/permanently_delete": {
+        "x-place": "/2/files"
+      },
+      "/2/files/properties/add": {
+        "x-place": "/2/files/properties"
+      },
+      "/2/files/properties/overwrite": {
+        "x-place": "/2/files/properties"
+      },
+      "/2/files/properties/update": {
+        "x-place": "/2/files/properties"
+      },
+      "/2/files/restore": {
+        "x-place": "/2/files"
+      },
+      "/2/files/save_url": {
+        "x-place": "/2/files"
+      },
+      "/2/files/save_url/check_job_status": {
+        "x-place": "/2/files"
+      },
+      "/2/files/search": {
+        "x-place": "/2/files"
+      },
+      "/2/files/search/continue_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/search_v2": {
+        "x-place": "/2/files"
+      },
+      "/2/files/tags/add": {
+        "x-place": "/2/files/tags"
+      },
+      "/2/files/tags/get": {
+        "x-place": "/2/files/tags"
+      },
+      "/2/files/tags/remove": {
+        "x-place": "/2/files/tags"
+      },
+      "/2/files/unlock_file_batch": {
+        "x-place": "/2/files"
+      },
+      "/2/files/upload": {
+        "x-place": "/2/files"
+      },
+      "/2/files/upload_session/append": {
+        "x-place": "/2/files/upload_session"
+      },
+      "/2/files/upload_session/append_batch": {
+        "x-place": "/2/files/upload_session"
+      },
+      "/2/files/upload_session/append_v2": {
+        "x-place": "/2/files/upload_session"
+      },
+      "/2/files/upload_session/finish": {
+        "x-place": "/2/files/upload_session"
+      },
+      "/2/files/upload_session/finish_batch": {
+        "x-place": "/2/files/upload_session"
+      },
+      "/2/files/upload_session/finish_batch/check": {
+        "x-place": "/2/files/upload_session"
+      },
+      "/2/files/upload_session/finish_batch_v2": {
+        "x-place": "/2/files/upload_session"
+      },
+      "/2/files/upload_session/start": {
+        "x-place": "/2/files/upload_session"
+      },
+      "/2/files/upload_session/start_batch": {
+        "x-place": "/2/files/upload_session"
+      },
+      "/2/openid/userinfo": {
+        "x-place": "/2/openid"
+      },
+      "/2/paper/docs/archive": {
+        "x-place": "/2/paper/docs"
+      },
+      "/2/paper/docs/create": {
+        "x-place": "/2/paper/docs"
+      },
+      "/2/paper/docs/download": {
+        "x-place": "/2/paper/docs"
+      },
+      "/2/paper/docs/folder_users/list": {
+        "x-place": "/2/paper/docs/folder_users"
+      },
+      "/2/paper/docs/folder_users/list/continue": {
+        "x-place": "/2/paper/docs/folder_users"
+      },
+      "/2/paper/docs/get_folder_info": {
+        "x-place": "/2/paper/docs"
+      },
+      "/2/paper/docs/get_metadata": {
+        "x-place": "/2/paper/docs"
+      },
+      "/2/paper/docs/list": {
+        "x-place": "/2/paper/docs"
+      },
+      "/2/paper/docs/list/continue": {
+        "x-place": "/2/paper/docs"
+      },
+      "/2/paper/docs/permanently_delete": {
+        "x-place": "/2/paper/docs"
+      },
+      "/2/paper/docs/sharing_policy/get": {
+        "x-place": "/2/paper/docs/sharing_policy"
+      },
+      "/2/paper/docs/sharing_policy/set": {
+        "x-place": "/2/paper/docs/sharing_policy"
+      },
+      "/2/paper/docs/update": {
+        "x-place": "/2/paper/docs"
+      },
+      "/2/paper/docs/users/add": {
+        "x-place": "/2/paper/docs/users"
+      },
+      "/2/paper/docs/users/list": {
+        "x-place": "/2/paper/docs/users"
+      },
+      "/2/paper/docs/users/list/continue": {
+        "x-place": "/2/paper/docs/users"
+      },
+      "/2/paper/docs/users/remove": {
+        "x-place": "/2/paper/docs/users"
+      },
+      "/2/paper/folders/create": {
+        "x-place": "/2/paper/folders"
+      },
+      "/2/sharing/add_file_member": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/add_folder_member": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/check_job_status": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/check_remove_member_job_status": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/check_share_job_status": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/create_shared_link": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/create_shared_link_with_settings": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/get_file_metadata": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/get_file_metadata/batch": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/get_folder_metadata": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/get_shared_link_file": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/get_shared_link_metadata": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/get_shared_links": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_file_members": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_file_members/batch": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_file_members/continue": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_folder_members": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_folder_members/continue": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_folders": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_folders/continue": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_mountable_folders": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_mountable_folders/continue": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_received_files": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_received_files/continue": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/list_shared_links": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/modify_shared_link_settings": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/mount_folder": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/relinquish_access": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/relinquish_file_membership": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/relinquish_folder_membership": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/remove_file_member_2": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/remove_folder_member": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/revoke_shared_link": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/set_access_inheritance": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/share_folder": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/transfer_folder": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/unmount_folder": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/unshare_file": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/unshare_folder": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/update_file_member": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/update_file_policy": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/update_folder_member": {
+        "x-place": "/2/sharing"
+      },
+      "/2/sharing/update_folder_policy": {
+        "x-place": "/2/sharing"
+      },
+      "/2/team/devices/list_member_devices": {
+        "x-place": "/2/team/devices"
+      },
+      "/2/team/devices/list_members_devices": {
+        "x-place": "/2/team/devices"
+      },
+      "/2/team/devices/list_team_devices": {
+        "x-place": "/2/team/devices"
+      },
+      "/2/team/devices/revoke_device_session": {
+        "x-place": "/2/team/devices"
+      },
+      "/2/team/devices/revoke_device_session_batch": {
+        "x-place": "/2/team/devices"
+      },
+      "/2/team/features/get_values": {
+        "x-place": "/2/team/features"
+      },
+      "/2/team/get_info": {
+        "x-place": "/2/team"
+      },
+      "/2/team/groups/create": {
+        "x-place": "/2/team/groups"
+      },
+      "/2/team/groups/delete": {
+        "x-place": "/2/team/groups"
+      },
+      "/2/team/groups/get_info": {
+        "x-place": "/2/team/groups"
+      },
+      "/2/team/groups/job_status/get": {
+        "x-place": "/2/team/groups/job_status"
+      },
+      "/2/team/groups/list": {
+        "x-place": "/2/team/groups"
+      },
+      "/2/team/groups/list/continue": {
+        "x-place": "/2/team/groups"
+      },
+      "/2/team/groups/members/add": {
+        "x-place": "/2/team/groups/members"
+      },
+      "/2/team/groups/members/list": {
+        "x-place": "/2/team/groups/members"
+      },
+      "/2/team/groups/members/list/continue": {
+        "x-place": "/2/team/groups/members"
+      },
+      "/2/team/groups/members/remove": {
+        "x-place": "/2/team/groups/members"
+      },
+      "/2/team/groups/members/set_access_type": {
+        "x-place": "/2/team/groups/members"
+      },
+      "/2/team/groups/update": {
+        "x-place": "/2/team/groups"
+      },
+      "/2/team/legal_holds/create_policy": {
+        "x-place": "/2/team/legal_holds"
+      },
+      "/2/team/legal_holds/get_policy": {
+        "x-place": "/2/team/legal_holds"
+      },
+      "/2/team/legal_holds/list_held_revisions": {
+        "x-place": "/2/team/legal_holds"
+      },
+      "/2/team/legal_holds/list_held_revisions_continue": {
+        "x-place": "/2/team/legal_holds"
+      },
+      "/2/team/legal_holds/list_policies": {
+        "x-place": "/2/team/legal_holds"
+      },
+      "/2/team/legal_holds/release_policy": {
+        "x-place": "/2/team/legal_holds"
+      },
+      "/2/team/legal_holds/update_policy": {
+        "x-place": "/2/team/legal_holds"
+      },
+      "/2/team/linked_apps/list_member_linked_apps": {
+        "x-place": "/2/team/linked_apps"
+      },
+      "/2/team/linked_apps/list_members_linked_apps": {
+        "x-place": "/2/team/linked_apps"
+      },
+      "/2/team/linked_apps/list_team_linked_apps": {
+        "x-place": "/2/team/linked_apps"
+      },
+      "/2/team/linked_apps/revoke_linked_app": {
+        "x-place": "/2/team/linked_apps"
+      },
+      "/2/team/linked_apps/revoke_linked_app_batch": {
+        "x-place": "/2/team/linked_apps"
+      },
+      "/2/team/member_space_limits/excluded_users/add": {
+        "x-place": "/2/team/member_space_limits/excluded_users"
+      },
+      "/2/team/member_space_limits/excluded_users/list": {
+        "x-place": "/2/team/member_space_limits/excluded_users"
+      },
+      "/2/team/member_space_limits/excluded_users/list/continue": {
+        "x-place": "/2/team/member_space_limits/excluded_users"
+      },
+      "/2/team/member_space_limits/excluded_users/remove": {
+        "x-place": "/2/team/member_space_limits/excluded_users"
+      },
+      "/2/team/member_space_limits/get_custom_quota": {
+        "x-place": "/2/team/member_space_limits"
+      },
+      "/2/team/member_space_limits/remove_custom_quota": {
+        "x-place": "/2/team/member_space_limits"
+      },
+      "/2/team/member_space_limits/set_custom_quota": {
+        "x-place": "/2/team/member_space_limits"
+      },
+      "/2/team/members/add": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/add/job_status/get": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/add/job_status/get_v2": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/add_v2": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/delete_former_member_files": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/delete_profile_photo": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/delete_profile_photo_v2": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/get_available_team_member_roles": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/get_info": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/get_info_v2": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/list": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/list/continue": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/list/continue_v2": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/list_v2": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/move_former_member_files": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/move_former_member_files/job_status/check": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/recover": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/remove": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/remove/job_status/get": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/secondary_emails/add": {
+        "x-place": "/2/team/members/secondary_emails"
+      },
+      "/2/team/members/secondary_emails/delete": {
+        "x-place": "/2/team/members/secondary_emails"
+      },
+      "/2/team/members/secondary_emails/resend_verification_emails": {
+        "x-place": "/2/team/members/secondary_emails"
+      },
+      "/2/team/members/send_welcome_email": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/set_admin_permissions": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/set_admin_permissions_v2": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/set_profile": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/set_profile_photo": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/set_profile_photo_v2": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/set_profile_v2": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/suspend": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/suspend_batch": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/suspend_batch/job_status/check": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/members/unsuspend": {
+        "x-place": "/2/team/members"
+      },
+      "/2/team/namespaces/list": {
+        "x-place": "/2/team/namespaces"
+      },
+      "/2/team/namespaces/list/continue": {
+        "x-place": "/2/team/namespaces"
+      },
+      "/2/team/properties/template/add": {
+        "x-place": "/2/team/properties/template"
+      },
+      "/2/team/properties/template/get": {
+        "x-place": "/2/team/properties/template"
+      },
+      "/2/team/reports/get_activity": {
+        "x-place": "/2/team/reports"
+      },
+      "/2/team/reports/get_devices": {
+        "x-place": "/2/team/reports"
+      },
+      "/2/team/reports/get_membership": {
+        "x-place": "/2/team/reports"
+      },
+      "/2/team/reports/get_storage": {
+        "x-place": "/2/team/reports"
+      },
+      "/2/team/sharing_allowlist/add": {
+        "x-place": "/2/team/sharing_allowlist"
+      },
+      "/2/team/sharing_allowlist/list": {
+        "x-place": "/2/team/sharing_allowlist"
+      },
+      "/2/team/sharing_allowlist/list/continue": {
+        "x-place": "/2/team/sharing_allowlist"
+      },
+      "/2/team/sharing_allowlist/remove": {
+        "x-place": "/2/team/sharing_allowlist"
+      },
+      "/2/team/team_folder/activate": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/archive": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/archive/check": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/create": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/get_info": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/list": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/list/continue": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/permanently_delete": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/rename": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/restore": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/team_folder/space_limit/get": {
+        "x-place": "/2/team/team_folder/space_limit"
+      },
+      "/2/team/team_folder/space_limit/set": {
+        "x-place": "/2/team/team_folder/space_limit"
+      },
+      "/2/team/team_folder/update_sync_settings": {
+        "x-place": "/2/team/team_folder"
+      },
+      "/2/team/token/get_authenticated_admin": {
+        "x-place": "/2/team/token"
+      },
+      "/2/team_log/get_events": {
+        "x-place": "/2/team_log"
+      },
+      "/2/team_log/get_events/continue": {
+        "x-place": "/2/team_log"
+      },
+      "/2/users/features/get_values": {
+        "x-place": "/2/users/features"
+      },
+      "/2/users/get_account": {
+        "x-place": "/2/users"
+      },
+      "/2/users/get_account_batch": {
+        "x-place": "/2/users"
+      },
+      "/2/users/get_current_account": {
+        "x-place": "/2/users"
+      },
+      "/2/users/get_space_usage": {
+        "x-place": "/2/users"
+      }
+    }
+  },
+  "omitted": [
+    "Dropbox-API-Select-User",
+    "Dropbox-API-Select-Admin",
+    "Dropbox-API-Path-Root"
+  ],
+  "properties": {
+    "Dropbox-API-Arg": "argument",
+    "Dropbox-API-Result": "result",
+    "X-Dropbox-Request-Id": "requestId"
+  },
+  "types": {
+    "common.RootInfo.other": "CommonRootInfoUnlisted"
+  },
+  "prefixes": {
+    "auth_apiv2.": "auth.",
+    "contacts_apiv2.": "contacts.",
+    "file_requests_apiv2.": "file_requests.",
+    "paper_apiv2.": "paper.",
+    "seen_state_apiv2.": "seen_state.",
+    "sharing_apiv2.": "sharing.",
+    "team_apiv2.": "team.",
+    "team_log_apiv2.": "team_log.",
+    "team_log_stone_gen.": "team_log.",
+    "team_namespaces_apiv2.": "team_namespaces.",
+    "team_reports_apiv2.": "team_reports."
+  }
+}
