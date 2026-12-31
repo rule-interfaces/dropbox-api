@@ -1,11 +1,12 @@
 # Notice
 
-`openapi.yaml` in this folder is Dropbox's description of its API, copied from
-https://github.com/dropbox/dropbox-api-spec at commit `c6becae09b3a1ef7ffee71f9fe360550c0f2a591` (committed
-17 December 2026), where it is `openapi/openapi.yaml`. It was copied on 29 December 2026; it was then still the newest
-version there. It is licensed under the MIT License, the text of which is in `LICENSE`, unchanged.
+`openapi.yaml` in this folder is Dropbox's description of its API, copied unchanged from
+https://github.com/dropbox/dropbox-api-spec, where it is `openapi/openapi.yaml` on `main`. The weekly update (`.github/workflows/update.yml`) copies it again, from the address
+in `source.json`, so the history of the file says when its copy was made.
+It is licensed under the MIT License, the text of which is in `LICENSE`, unchanged;
+the update stops when that text changes.
 
-The file was not changed: it is byte-identical to the one at that commit. It names the Dropbox Developer Terms as the
+The file names the Dropbox Developer Terms as the
 terms of the service; those (version 1.5 of 1 March 2025) let an open source licence go before them.
 
 ## What was checked
