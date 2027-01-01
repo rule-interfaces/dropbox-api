@@ -143,7 +143,7 @@ extension DropboxContracts2.Team.MemberSpaceLimits {
 }
 
 extension DropboxContracts2.Team.MemberSpaceLimits.Reply {
-    public struct GetCustomQuotaHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetCustomQuotaHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -153,7 +153,7 @@ extension DropboxContracts2.Team.MemberSpaceLimits.Reply {
 }
 
 extension DropboxContracts2.Team.MemberSpaceLimits.Reply {
-    public struct RemoveCustomQuotaHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RemoveCustomQuotaHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -163,7 +163,7 @@ extension DropboxContracts2.Team.MemberSpaceLimits.Reply {
 }
 
 extension DropboxContracts2.Team.MemberSpaceLimits.Reply {
-    public struct SetCustomQuotaHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SetCustomQuotaHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

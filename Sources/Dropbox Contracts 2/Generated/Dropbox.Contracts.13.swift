@@ -96,7 +96,7 @@ extension DropboxContracts2.Team.Namespaces {
 }
 
 extension DropboxContracts2.Team.Namespaces.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -106,7 +106,7 @@ extension DropboxContracts2.Team.Namespaces.Reply {
 }
 
 extension DropboxContracts2.Team.Namespaces.Reply {
-    public struct ListContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

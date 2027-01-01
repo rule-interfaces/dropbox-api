@@ -60,7 +60,7 @@ extension DropboxContracts1.Check {
 }
 
 extension DropboxContracts1.Check.Reply {
-    public struct AppHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AppHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -70,7 +70,7 @@ extension DropboxContracts1.Check.Reply {
 }
 
 extension DropboxContracts1.Check.Reply {
-    public struct UserHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UserHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

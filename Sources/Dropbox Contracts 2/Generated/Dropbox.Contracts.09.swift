@@ -154,7 +154,7 @@ extension DropboxContracts2.Team.MemberSpaceLimits.ExcludedUsers {
 }
 
 extension DropboxContracts2.Team.MemberSpaceLimits.ExcludedUsers.Reply {
-    public struct AddHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -164,7 +164,7 @@ extension DropboxContracts2.Team.MemberSpaceLimits.ExcludedUsers.Reply {
 }
 
 extension DropboxContracts2.Team.MemberSpaceLimits.ExcludedUsers.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -174,7 +174,7 @@ extension DropboxContracts2.Team.MemberSpaceLimits.ExcludedUsers.Reply {
 }
 
 extension DropboxContracts2.Team.MemberSpaceLimits.ExcludedUsers.Reply {
-    public struct ListContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -184,7 +184,7 @@ extension DropboxContracts2.Team.MemberSpaceLimits.ExcludedUsers.Reply {
 }
 
 extension DropboxContracts2.Team.MemberSpaceLimits.ExcludedUsers.Reply {
-    public struct RemoveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RemoveHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

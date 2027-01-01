@@ -1131,7 +1131,7 @@ extension DropboxContracts2.Sharing.Request {
 }
 
 extension DropboxContracts2.Sharing.Request {
-    public struct GetSharedLinkFileHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetSharedLinkFileHeaders: Hashable, HTTP.Header.Record {
         public var argument: Dropbox.SharingGetSharedLinkFileArg
 
         public init(argument: Dropbox.SharingGetSharedLinkFileArg) {
@@ -1543,7 +1543,7 @@ extension DropboxContracts2.Sharing {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct AddFileMemberHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddFileMemberHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1553,7 +1553,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct AddFolderMemberHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddFolderMemberHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1563,7 +1563,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct CheckJobStatusHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CheckJobStatusHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1573,7 +1573,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct CheckRemoveMemberJobStatusHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CheckRemoveMemberJobStatusHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1583,7 +1583,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct CheckShareJobStatusHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CheckShareJobStatusHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1593,7 +1593,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct CreateSharedLinkHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateSharedLinkHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1603,7 +1603,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct CreateSharedLinkWithSettingsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateSharedLinkWithSettingsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1613,7 +1613,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct GetFileMetadataHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetFileMetadataHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1623,7 +1623,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct GetFileMetadataBatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetFileMetadataBatchHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1633,7 +1633,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct GetFolderMetadataHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetFolderMetadataHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1643,7 +1643,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct GetSharedLinkFileHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetSharedLinkFileHeaders: Hashable, HTTP.Header.Record {
         public var result: Dropbox.SharingSharedLinkMetadata
         public var requestId: String?
 
@@ -1655,7 +1655,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct GetSharedLinkMetadataHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetSharedLinkMetadataHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1665,7 +1665,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct GetSharedLinksHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetSharedLinksHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1675,7 +1675,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListFileMembersHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListFileMembersHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1685,7 +1685,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListFileMembersBatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListFileMembersBatchHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1695,7 +1695,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListFileMembersContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListFileMembersContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1705,7 +1705,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListFolderMembersHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListFolderMembersHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1715,7 +1715,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListFolderMembersContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListFolderMembersContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1725,7 +1725,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListFoldersHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListFoldersHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1735,7 +1735,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListFoldersContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListFoldersContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1745,7 +1745,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListMountableFoldersHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListMountableFoldersHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1755,7 +1755,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListMountableFoldersContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListMountableFoldersContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1765,7 +1765,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListReceivedFilesHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListReceivedFilesHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1775,7 +1775,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListReceivedFilesContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListReceivedFilesContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1785,7 +1785,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ListSharedLinksHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListSharedLinksHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1795,7 +1795,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ModifySharedLinkSettingsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ModifySharedLinkSettingsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1805,7 +1805,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct MountFolderHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct MountFolderHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1815,7 +1815,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct RelinquishAccessHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RelinquishAccessHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1825,7 +1825,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct RelinquishFileMembershipHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RelinquishFileMembershipHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1835,7 +1835,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct RelinquishFolderMembershipHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RelinquishFolderMembershipHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1845,7 +1845,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct RemoveFileMember2Headers: Hashable, Sendable, HTTP.Header.Record {
+    public struct RemoveFileMember2Headers: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1855,7 +1855,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct RemoveFolderMemberHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RemoveFolderMemberHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1865,7 +1865,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct RevokeSharedLinkHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RevokeSharedLinkHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1875,7 +1875,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct SetAccessInheritanceHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SetAccessInheritanceHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1885,7 +1885,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct ShareFolderHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ShareFolderHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1895,7 +1895,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct TransferFolderHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct TransferFolderHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1905,7 +1905,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct UnmountFolderHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UnmountFolderHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1915,7 +1915,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct UnshareFileHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UnshareFileHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1925,7 +1925,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct UnshareFolderHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UnshareFolderHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1935,7 +1935,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct UpdateFileMemberHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateFileMemberHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1945,7 +1945,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct UpdateFilePolicyHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateFilePolicyHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1955,7 +1955,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct UpdateFolderMemberHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateFolderMemberHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -1965,7 +1965,7 @@ extension DropboxContracts2.Sharing.Reply {
 }
 
 extension DropboxContracts2.Sharing.Reply {
-    public struct UpdateFolderPolicyHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateFolderPolicyHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

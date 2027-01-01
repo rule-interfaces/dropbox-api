@@ -59,7 +59,7 @@ extension DropboxContracts2.Team {
 }
 
 extension DropboxContracts2.Team.Reply {
-    public struct GetInfoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetInfoHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

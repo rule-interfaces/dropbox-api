@@ -102,7 +102,7 @@ extension DropboxContracts1.Files.CopyReference {
 }
 
 extension DropboxContracts1.Files.CopyReference.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -112,7 +112,7 @@ extension DropboxContracts1.Files.CopyReference.Reply {
 }
 
 extension DropboxContracts1.Files.CopyReference.Reply {
-    public struct SaveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SaveHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

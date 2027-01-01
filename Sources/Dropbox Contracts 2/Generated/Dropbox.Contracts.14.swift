@@ -109,7 +109,7 @@ extension DropboxContracts2.Team.Properties.Template {
 }
 
 extension DropboxContracts2.Team.Properties.Template.Reply {
-    public struct AddHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -119,7 +119,7 @@ extension DropboxContracts2.Team.Properties.Template.Reply {
 }
 
 extension DropboxContracts2.Team.Properties.Template.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

@@ -126,7 +126,7 @@ extension DropboxContracts1.Files.Properties {
 }
 
 extension DropboxContracts1.Files.Properties.Reply {
-    public struct AddHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -136,7 +136,7 @@ extension DropboxContracts1.Files.Properties.Reply {
 }
 
 extension DropboxContracts1.Files.Properties.Reply {
-    public struct OverwriteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct OverwriteHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -146,7 +146,7 @@ extension DropboxContracts1.Files.Properties.Reply {
 }
 
 extension DropboxContracts1.Files.Properties.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

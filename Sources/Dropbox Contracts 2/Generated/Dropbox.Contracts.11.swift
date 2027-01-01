@@ -147,7 +147,7 @@ extension DropboxContracts2.Team.Members.SecondaryEmails {
 }
 
 extension DropboxContracts2.Team.Members.SecondaryEmails.Reply {
-    public struct AddHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -157,7 +157,7 @@ extension DropboxContracts2.Team.Members.SecondaryEmails.Reply {
 }
 
 extension DropboxContracts2.Team.Members.SecondaryEmails.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -167,7 +167,7 @@ extension DropboxContracts2.Team.Members.SecondaryEmails.Reply {
 }
 
 extension DropboxContracts2.Team.Members.SecondaryEmails.Reply {
-    public struct ResendVerificationEmailsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ResendVerificationEmailsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

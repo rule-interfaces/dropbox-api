@@ -1,5 +1,4 @@
 public import Dropbox_Contracts_2
-public import Dropbox_Types
 public import Dropbox_Types_7
 public import Dropbox_Types_8
 public import HTTP

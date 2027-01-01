@@ -106,7 +106,7 @@ extension DropboxContracts1.Files.Alpha.Request {
 }
 
 extension DropboxContracts1.Files.Alpha.Request {
-    public struct UploadHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UploadHeaders: Hashable, HTTP.Header.Record {
         public var argument: Dropbox.FilesUploadArg
 
         public init(argument: Dropbox.FilesUploadArg) {
@@ -120,7 +120,7 @@ extension DropboxContracts1.Files.Alpha {
 }
 
 extension DropboxContracts1.Files.Alpha.Reply {
-    public struct GetMetadataHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetMetadataHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -130,7 +130,7 @@ extension DropboxContracts1.Files.Alpha.Reply {
 }
 
 extension DropboxContracts1.Files.Alpha.Reply {
-    public struct UploadHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UploadHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

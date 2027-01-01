@@ -190,7 +190,7 @@ extension DropboxContracts2.Team.LinkedApps {
 }
 
 extension DropboxContracts2.Team.LinkedApps.Reply {
-    public struct ListMemberLinkedAppsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListMemberLinkedAppsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -200,7 +200,7 @@ extension DropboxContracts2.Team.LinkedApps.Reply {
 }
 
 extension DropboxContracts2.Team.LinkedApps.Reply {
-    public struct ListMembersLinkedAppsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListMembersLinkedAppsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -210,7 +210,7 @@ extension DropboxContracts2.Team.LinkedApps.Reply {
 }
 
 extension DropboxContracts2.Team.LinkedApps.Reply {
-    public struct ListTeamLinkedAppsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListTeamLinkedAppsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -220,7 +220,7 @@ extension DropboxContracts2.Team.LinkedApps.Reply {
 }
 
 extension DropboxContracts2.Team.LinkedApps.Reply {
-    public struct RevokeLinkedAppHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RevokeLinkedAppHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -230,7 +230,7 @@ extension DropboxContracts2.Team.LinkedApps.Reply {
 }
 
 extension DropboxContracts2.Team.LinkedApps.Reply {
-    public struct RevokeLinkedAppBatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RevokeLinkedAppBatchHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

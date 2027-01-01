@@ -119,7 +119,7 @@ extension DropboxContracts2.Team.Reports {
 }
 
 extension DropboxContracts2.Team.Reports.Reply {
-    public struct GetActivityHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetActivityHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -129,7 +129,7 @@ extension DropboxContracts2.Team.Reports.Reply {
 }
 
 extension DropboxContracts2.Team.Reports.Reply {
-    public struct GetDevicesHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetDevicesHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -139,7 +139,7 @@ extension DropboxContracts2.Team.Reports.Reply {
 }
 
 extension DropboxContracts2.Team.Reports.Reply {
-    public struct GetMembershipHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetMembershipHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -149,7 +149,7 @@ extension DropboxContracts2.Team.Reports.Reply {
 }
 
 extension DropboxContracts2.Team.Reports.Reply {
-    public struct GetStorageHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetStorageHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

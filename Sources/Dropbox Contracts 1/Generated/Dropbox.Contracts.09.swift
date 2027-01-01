@@ -313,7 +313,7 @@ extension DropboxContracts1.FileRequests {
 }
 
 extension DropboxContracts1.FileRequests.Reply {
-    public struct CountHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CountHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -323,7 +323,7 @@ extension DropboxContracts1.FileRequests.Reply {
 }
 
 extension DropboxContracts1.FileRequests.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -333,7 +333,7 @@ extension DropboxContracts1.FileRequests.Reply {
 }
 
 extension DropboxContracts1.FileRequests.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -343,7 +343,7 @@ extension DropboxContracts1.FileRequests.Reply {
 }
 
 extension DropboxContracts1.FileRequests.Reply {
-    public struct DeleteAllClosedHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteAllClosedHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -353,7 +353,7 @@ extension DropboxContracts1.FileRequests.Reply {
 }
 
 extension DropboxContracts1.FileRequests.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -363,7 +363,7 @@ extension DropboxContracts1.FileRequests.Reply {
 }
 
 extension DropboxContracts1.FileRequests.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -373,7 +373,7 @@ extension DropboxContracts1.FileRequests.Reply {
 }
 
 extension DropboxContracts1.FileRequests.Reply {
-    public struct ListContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -383,7 +383,7 @@ extension DropboxContracts1.FileRequests.Reply {
 }
 
 extension DropboxContracts1.FileRequests.Reply {
-    public struct ListV2Headers: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListV2Headers: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -393,7 +393,7 @@ extension DropboxContracts1.FileRequests.Reply {
 }
 
 extension DropboxContracts1.FileRequests.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

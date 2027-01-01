@@ -233,7 +233,7 @@ extension DropboxContracts1.Paper.Docs.Request {
 }
 
 extension DropboxContracts1.Paper.Docs.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var argument: Dropbox.PaperPaperDocCreateArgs
 
         public init(argument: Dropbox.PaperPaperDocCreateArgs) {
@@ -243,7 +243,7 @@ extension DropboxContracts1.Paper.Docs.Request {
 }
 
 extension DropboxContracts1.Paper.Docs.Request {
-    public struct DownloadHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DownloadHeaders: Hashable, HTTP.Header.Record {
         public var argument: Dropbox.PaperPaperDocExport
 
         public init(argument: Dropbox.PaperPaperDocExport) {
@@ -286,7 +286,7 @@ extension DropboxContracts1.Paper.Docs.Request {
 }
 
 extension DropboxContracts1.Paper.Docs.Request {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var argument: Dropbox.PaperPaperDocUpdateArgs
 
         public init(argument: Dropbox.PaperPaperDocUpdateArgs) {
@@ -300,7 +300,7 @@ extension DropboxContracts1.Paper.Docs {
 }
 
 extension DropboxContracts1.Paper.Docs.Reply {
-    public struct ArchiveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ArchiveHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -310,7 +310,7 @@ extension DropboxContracts1.Paper.Docs.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -320,7 +320,7 @@ extension DropboxContracts1.Paper.Docs.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.Reply {
-    public struct DownloadHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DownloadHeaders: Hashable, HTTP.Header.Record {
         public var result: Dropbox.PaperPaperDocExportResult
         public var requestId: String?
 
@@ -332,7 +332,7 @@ extension DropboxContracts1.Paper.Docs.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.Reply {
-    public struct GetFolderInfoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetFolderInfoHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -342,7 +342,7 @@ extension DropboxContracts1.Paper.Docs.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.Reply {
-    public struct GetMetadataHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetMetadataHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -352,7 +352,7 @@ extension DropboxContracts1.Paper.Docs.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -362,7 +362,7 @@ extension DropboxContracts1.Paper.Docs.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.Reply {
-    public struct ListContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -372,7 +372,7 @@ extension DropboxContracts1.Paper.Docs.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.Reply {
-    public struct PermanentlyDeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct PermanentlyDeleteHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -382,7 +382,7 @@ extension DropboxContracts1.Paper.Docs.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

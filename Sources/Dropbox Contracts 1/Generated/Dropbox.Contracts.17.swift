@@ -47,7 +47,7 @@ extension DropboxContracts1.Openid {
 }
 
 extension DropboxContracts1.Openid.Reply {
-    public struct UserinfoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UserinfoHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

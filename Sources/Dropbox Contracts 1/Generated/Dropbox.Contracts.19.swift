@@ -96,7 +96,7 @@ extension DropboxContracts1.Paper.Docs.SharingPolicy {
 }
 
 extension DropboxContracts1.Paper.Docs.SharingPolicy.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -106,7 +106,7 @@ extension DropboxContracts1.Paper.Docs.SharingPolicy.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.SharingPolicy.Reply {
-    public struct SetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SetHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

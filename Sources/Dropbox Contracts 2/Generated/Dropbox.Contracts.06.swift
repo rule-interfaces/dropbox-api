@@ -212,7 +212,7 @@ extension DropboxContracts2.Team.Groups {
 }
 
 extension DropboxContracts2.Team.Groups.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -222,7 +222,7 @@ extension DropboxContracts2.Team.Groups.Reply {
 }
 
 extension DropboxContracts2.Team.Groups.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -232,7 +232,7 @@ extension DropboxContracts2.Team.Groups.Reply {
 }
 
 extension DropboxContracts2.Team.Groups.Reply {
-    public struct GetInfoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetInfoHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -242,7 +242,7 @@ extension DropboxContracts2.Team.Groups.Reply {
 }
 
 extension DropboxContracts2.Team.Groups.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -252,7 +252,7 @@ extension DropboxContracts2.Team.Groups.Reply {
 }
 
 extension DropboxContracts2.Team.Groups.Reply {
-    public struct ListContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -262,7 +262,7 @@ extension DropboxContracts2.Team.Groups.Reply {
 }
 
 extension DropboxContracts2.Team.Groups.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

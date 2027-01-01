@@ -69,7 +69,7 @@ extension DropboxContracts1.Paper.Folders {
 }
 
 extension DropboxContracts1.Paper.Folders.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

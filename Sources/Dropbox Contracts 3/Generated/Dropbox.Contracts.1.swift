@@ -89,7 +89,7 @@ extension DropboxContracts3.TeamLog {
 }
 
 extension DropboxContracts3.TeamLog.Reply {
-    public struct GetEventsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetEventsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -99,7 +99,7 @@ extension DropboxContracts3.TeamLog.Reply {
 }
 
 extension DropboxContracts3.TeamLog.Reply {
-    public struct GetEventsContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetEventsContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

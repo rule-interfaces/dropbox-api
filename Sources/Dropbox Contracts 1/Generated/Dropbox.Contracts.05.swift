@@ -79,7 +79,7 @@ extension DropboxContracts1.Contacts {
 }
 
 extension DropboxContracts1.Contacts.Reply {
-    public struct DeleteManualContactsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteManualContactsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -89,7 +89,7 @@ extension DropboxContracts1.Contacts.Reply {
 }
 
 extension DropboxContracts1.Contacts.Reply {
-    public struct DeleteManualContactsBatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteManualContactsBatchHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

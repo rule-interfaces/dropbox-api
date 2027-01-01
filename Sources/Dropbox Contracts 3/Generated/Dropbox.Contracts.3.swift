@@ -135,7 +135,7 @@ extension DropboxContracts3.Users {
 }
 
 extension DropboxContracts3.Users.Reply {
-    public struct GetAccountHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetAccountHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -145,7 +145,7 @@ extension DropboxContracts3.Users.Reply {
 }
 
 extension DropboxContracts3.Users.Reply {
-    public struct GetAccountBatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetAccountBatchHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -155,7 +155,7 @@ extension DropboxContracts3.Users.Reply {
 }
 
 extension DropboxContracts3.Users.Reply {
-    public struct GetCurrentAccountHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetCurrentAccountHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -165,7 +165,7 @@ extension DropboxContracts3.Users.Reply {
 }
 
 extension DropboxContracts3.Users.Reply {
-    public struct GetSpaceUsageHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetSpaceUsageHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

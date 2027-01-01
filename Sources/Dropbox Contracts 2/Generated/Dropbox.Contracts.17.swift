@@ -127,7 +127,7 @@ extension DropboxContracts2.Team.SharingAllowlist {
 }
 
 extension DropboxContracts2.Team.SharingAllowlist.Reply {
-    public struct AddHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -137,7 +137,7 @@ extension DropboxContracts2.Team.SharingAllowlist.Reply {
 }
 
 extension DropboxContracts2.Team.SharingAllowlist.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -147,7 +147,7 @@ extension DropboxContracts2.Team.SharingAllowlist.Reply {
 }
 
 extension DropboxContracts2.Team.SharingAllowlist.Reply {
-    public struct ListContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -157,7 +157,7 @@ extension DropboxContracts2.Team.SharingAllowlist.Reply {
 }
 
 extension DropboxContracts2.Team.SharingAllowlist.Reply {
-    public struct RemoveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RemoveHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

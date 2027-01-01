@@ -69,7 +69,7 @@ extension DropboxContracts2.Team.Features {
 }
 
 extension DropboxContracts2.Team.Features.Reply {
-    public struct GetValuesHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetValuesHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

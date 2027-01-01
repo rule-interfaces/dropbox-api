@@ -81,7 +81,7 @@ extension DropboxContracts1.Auth.Token {
 }
 
 extension DropboxContracts1.Auth.Token.Reply {
-    public struct FromOauth1Headers: Hashable, Sendable, HTTP.Header.Record {
+    public struct FromOauth1Headers: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -91,7 +91,7 @@ extension DropboxContracts1.Auth.Token.Reply {
 }
 
 extension DropboxContracts1.Auth.Token.Reply {
-    public struct RevokeHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RevokeHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

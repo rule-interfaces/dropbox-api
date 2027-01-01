@@ -53,7 +53,7 @@ extension DropboxContracts2.Team.Token {
 }
 
 extension DropboxContracts2.Team.Token.Reply {
-    public struct GetAuthenticatedAdminHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetAuthenticatedAdminHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

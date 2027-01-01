@@ -180,7 +180,7 @@ extension DropboxContracts2.Team.Devices {
 }
 
 extension DropboxContracts2.Team.Devices.Reply {
-    public struct ListMemberDevicesHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListMemberDevicesHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -190,7 +190,7 @@ extension DropboxContracts2.Team.Devices.Reply {
 }
 
 extension DropboxContracts2.Team.Devices.Reply {
-    public struct ListMembersDevicesHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListMembersDevicesHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -200,7 +200,7 @@ extension DropboxContracts2.Team.Devices.Reply {
 }
 
 extension DropboxContracts2.Team.Devices.Reply {
-    public struct ListTeamDevicesHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListTeamDevicesHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -210,7 +210,7 @@ extension DropboxContracts2.Team.Devices.Reply {
 }
 
 extension DropboxContracts2.Team.Devices.Reply {
-    public struct RevokeDeviceSessionHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RevokeDeviceSessionHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -220,7 +220,7 @@ extension DropboxContracts2.Team.Devices.Reply {
 }
 
 extension DropboxContracts2.Team.Devices.Reply {
-    public struct RevokeDeviceSessionBatchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RevokeDeviceSessionBatchHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

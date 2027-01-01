@@ -109,7 +109,7 @@ extension DropboxContracts2.Team.TeamFolder.SpaceLimit {
 }
 
 extension DropboxContracts2.Team.TeamFolder.SpaceLimit.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -119,7 +119,7 @@ extension DropboxContracts2.Team.TeamFolder.SpaceLimit.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.SpaceLimit.Reply {
-    public struct SetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SetHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

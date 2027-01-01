@@ -86,7 +86,7 @@ extension DropboxContracts1.Account {
 }
 
 extension DropboxContracts1.Account.Request {
-    public struct GetPhotoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetPhotoHeaders: Hashable, HTTP.Header.Record {
         public var argument: Dropbox.AccountAccountPhotoGetArg
 
         public init(argument: Dropbox.AccountAccountPhotoGetArg) {
@@ -111,7 +111,7 @@ extension DropboxContracts1.Account {
 }
 
 extension DropboxContracts1.Account.Reply {
-    public struct DeleteProfilePhotoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteProfilePhotoHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -121,7 +121,7 @@ extension DropboxContracts1.Account.Reply {
 }
 
 extension DropboxContracts1.Account.Reply {
-    public struct GetPhotoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetPhotoHeaders: Hashable, HTTP.Header.Record {
         public var result: Dropbox.AccountAccountPhotoGetResult
         public var requestId: String?
 
@@ -133,7 +133,7 @@ extension DropboxContracts1.Account.Reply {
 }
 
 extension DropboxContracts1.Account.Reply {
-    public struct SetProfilePhotoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SetProfilePhotoHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

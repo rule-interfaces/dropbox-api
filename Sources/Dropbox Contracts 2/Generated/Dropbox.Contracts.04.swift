@@ -68,7 +68,7 @@ extension DropboxContracts2.Team.Groups.JobStatus {
 }
 
 extension DropboxContracts2.Team.Groups.JobStatus.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

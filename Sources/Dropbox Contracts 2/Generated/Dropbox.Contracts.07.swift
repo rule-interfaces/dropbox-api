@@ -295,7 +295,7 @@ extension DropboxContracts2.Team.LegalHolds {
 }
 
 extension DropboxContracts2.Team.LegalHolds.Reply {
-    public struct CreatePolicyHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreatePolicyHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -305,7 +305,7 @@ extension DropboxContracts2.Team.LegalHolds.Reply {
 }
 
 extension DropboxContracts2.Team.LegalHolds.Reply {
-    public struct GetPolicyHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetPolicyHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -315,7 +315,7 @@ extension DropboxContracts2.Team.LegalHolds.Reply {
 }
 
 extension DropboxContracts2.Team.LegalHolds.Reply {
-    public struct ListHeldRevisionsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeldRevisionsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -325,7 +325,7 @@ extension DropboxContracts2.Team.LegalHolds.Reply {
 }
 
 extension DropboxContracts2.Team.LegalHolds.Reply {
-    public struct ListHeldRevisionsContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeldRevisionsContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -335,7 +335,7 @@ extension DropboxContracts2.Team.LegalHolds.Reply {
 }
 
 extension DropboxContracts2.Team.LegalHolds.Reply {
-    public struct ListPoliciesHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListPoliciesHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -345,7 +345,7 @@ extension DropboxContracts2.Team.LegalHolds.Reply {
 }
 
 extension DropboxContracts2.Team.LegalHolds.Reply {
-    public struct ReleasePolicyHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ReleasePolicyHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -355,7 +355,7 @@ extension DropboxContracts2.Team.LegalHolds.Reply {
 }
 
 extension DropboxContracts2.Team.LegalHolds.Reply {
-    public struct UpdatePolicyHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdatePolicyHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

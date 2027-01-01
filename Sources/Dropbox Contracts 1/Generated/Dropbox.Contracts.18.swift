@@ -107,7 +107,7 @@ extension DropboxContracts1.Paper.Docs.FolderUsers {
 }
 
 extension DropboxContracts1.Paper.Docs.FolderUsers.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -117,7 +117,7 @@ extension DropboxContracts1.Paper.Docs.FolderUsers.Reply {
 }
 
 extension DropboxContracts1.Paper.Docs.FolderUsers.Reply {
-    public struct ListContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

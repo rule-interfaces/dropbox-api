@@ -393,7 +393,7 @@ extension DropboxContracts2.Team.TeamFolder {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct ActivateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ActivateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -403,7 +403,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct ArchiveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ArchiveHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -413,7 +413,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct ArchiveCheckHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ArchiveCheckHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -423,7 +423,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -433,7 +433,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct GetInfoHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetInfoHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -443,7 +443,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -453,7 +453,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct ListContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -463,7 +463,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct PermanentlyDeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct PermanentlyDeleteHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -473,7 +473,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct RenameHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RenameHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -483,7 +483,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct RestoreHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RestoreHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -493,7 +493,7 @@ extension DropboxContracts2.Team.TeamFolder.Reply {
 }
 
 extension DropboxContracts2.Team.TeamFolder.Reply {
-    public struct UpdateSyncSettingsHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateSyncSettingsHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {

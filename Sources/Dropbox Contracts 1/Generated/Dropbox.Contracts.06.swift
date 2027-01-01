@@ -236,7 +236,7 @@ extension DropboxContracts1.FileProperties.Properties {
 }
 
 extension DropboxContracts1.FileProperties.Properties.Reply {
-    public struct AddHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct AddHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -246,7 +246,7 @@ extension DropboxContracts1.FileProperties.Properties.Reply {
 }
 
 extension DropboxContracts1.FileProperties.Properties.Reply {
-    public struct OverwriteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct OverwriteHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -256,7 +256,7 @@ extension DropboxContracts1.FileProperties.Properties.Reply {
 }
 
 extension DropboxContracts1.FileProperties.Properties.Reply {
-    public struct RemoveHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct RemoveHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -266,7 +266,7 @@ extension DropboxContracts1.FileProperties.Properties.Reply {
 }
 
 extension DropboxContracts1.FileProperties.Properties.Reply {
-    public struct SearchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SearchHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -276,7 +276,7 @@ extension DropboxContracts1.FileProperties.Properties.Reply {
 }
 
 extension DropboxContracts1.FileProperties.Properties.Reply {
-    public struct SearchContinueHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SearchContinueHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
@@ -286,7 +286,7 @@ extension DropboxContracts1.FileProperties.Properties.Reply {
 }
 
 extension DropboxContracts1.FileProperties.Properties.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var requestId: String?
 
         public init(requestId: String? = nil) {
