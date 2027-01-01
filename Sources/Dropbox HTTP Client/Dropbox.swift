@@ -28,7 +28,7 @@
             var fields = [IETF.RFC.`9110`.Field(name: .authorization, value: try .init(bearer.authorizationHeaderValue()))]
             fields.reserveCapacity(3)
             if let member { fields.append(.init(name: member.name, value: try .init(member.id))) }
-            if let root { fields.append(.init(name: Dropbox.Root.name, value: try .init(Self.text(root)))) }
+            if let root { fields.append(.init(name: Dropbox.Root.name, value: try .init(root.json.serialize()))) }
             let origins = Dropbox.origins.map { IETF.RFC.`3986`.URI(unchecked: $0) }
             return client.origin(origin, and: origins).prepared { [fields] request throws(HTTP.Client.Error) in
                 guard !Self.isOpen(request.target) else { return request }
@@ -39,16 +39,6 @@
                 }
                 return request
             }
-        }
-
-        private static func text(_ root: Dropbox.Root) throws(IETF.RFC.`9110`.Field.Error) -> String {
-            var text: [UInt8] = []
-            do throws(JSON.Error) {
-                try JSON.coder.serialize(root.json, into: &text)
-            } catch {
-                throw .invalidFieldValue(value: "", reason: error.description)
-            }
-            return String(decoding: text, as: UTF8.self)
         }
 
         private static func isOpen(_ target: IETF.RFC.`9110`.Target) -> Bool {

@@ -41,13 +41,7 @@ extension Dropbox.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
-        do throws(JSON.Error) {
-            try JSON.coder.serialize(Dropbox.Failure.Explanation(code: code, reason: reason).json, into: &text)
-        } catch {
-            throw .unprintable
-        }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = Dropbox.Failure.Explanation(code: code, reason: reason).json.serialize(as: [Byte].self)
     }
 }
 
