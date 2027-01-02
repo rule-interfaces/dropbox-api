@@ -13,6 +13,10 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - `.product(name: "Dropbox HTTP Client", package: "dropbox-api")`, which needs `traits: ["HTTPClient"]` on the `.package` line
 - `.product(name: "Dropbox Test Support", package: "dropbox-api")`
 
+## Start
+
+`Dropbox HTTP Client` sends each call to the host Dropbox gives it, and with it the access token, and where they are given the team member it acts for and the path root. The call that waits for a change, `files.listFolderLongpoll`, goes to its host without them, because Dropbox takes no token there. `swift run --traits Generator "Dropbox Generator" generate --description Tests/Fixtures/openapi.yaml` writes the code again, and `coverage` in the place of `generate` lists what is missing.
+
 ## Products
 
 - `Dropbox` (library)
@@ -444,5 +448,3 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 ## Notice
 
 `Tests/Fixtures/openapi.yaml` is Dropbox's own description of its API, 267 operations, copied unchanged from [dropbox/dropbox-api-spec](https://github.com/dropbox/dropbox-api-spec/blob/c6becae09b3a1ef7ffee71f9fe360550c0f2a591/openapi/openapi.yaml). It keeps its own licence, the MIT License in `Tests/Fixtures/LICENSE`; the licences of this package cover only what we add. This package is independent of Dropbox, which neither makes nor endorses it.
-
-`Dropbox HTTP Client` sends each call to the host Dropbox gives it, and with it the access token, and where they are given the team member it acts for and the path root. The call that waits for a change, `files.listFolderLongpoll`, goes to its host without them, because Dropbox takes no token there. `swift run --traits Generator "Dropbox Generator" generate --description Tests/Fixtures/openapi.yaml` writes the code again, and `coverage` in the place of `generate` lists what is missing.
